@@ -1,0 +1,39 @@
+=========
+Atomistic
+=========
+
+:Ontology IRI: `https://w3id.org/emmo/domain/atomistic <https://w3id.org/emmo/domain/atomistic>`__
+:Namespace: https://w3id.org/emmo/domain/atomistic#
+:Version IRI: `https://w3id.org/emmo/domain/0.0.4/atomistic <https://w3id.org/emmo/domain/0.0.4/atomistic>`__
+:Version Info: 0.0.1
+
+Abstract
+--------
+
+An EMMO-based domain ontology for atomistic and electronic modelling. Atomistic is released under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+Comment
+-------
+
+Contacts:
+Jesper Friis
+SINTEF
+email: jesper.friis@sintef.no
+
+Francesca L. Bleken
+SINTEF
+email: francesca.l.bleken@sintef.no
+
+This ontology is generated with data from the ASE Python package.
+
+Details
+-------
+
+:Creator:
+
+   - Francesca L. Bleken
+   - Jesper Friis
+
+:Contributor: SINTEF
+:Publisher: EMMC ASBL
+:EMMO 5525a055 dda5 4556 8b91 f0d22fa676cc: `https://creativecommons.org/licenses/by/4.0/legalcode <https://creativecommons.org/licenses/by/4.0/legalcode>`__
