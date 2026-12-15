@@ -397,6 +397,36 @@ the potential energies for all the particles in the system."""@en .
 (time-independent) Schrödinger equation."""@en .
 
 
+###  https://w3id.org/emmo/domain/atomistic#EMMO_75a5faaf_0349_4e6f_9c2f_536bccaf398c
+:EMMO_75a5faaf_0349_4e6f_9c2f_536bccaf398c rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_29fd60b8-b709-4bc9-8e0e-19498abb5da0 ;
+                                           skos:altLabel "AtomisticSystem"@en ;
+                                           skos:prefLabel "AtomisticSystemModel"@en ;
+                                           <https://w3id.org/emmo#elucidation> "A model of a material system given by the set of atoms, with their positions and, if periodic, the simulation cell, that an atomistic calculation is run on."@en .
+
+###  https://w3id.org/emmo/domain/atomistic#EMMO_65d21b22_74a2_45c1_8037_1b5987aff6b3
+:EMMO_65d21b22_74a2_45c1_8037_1b5987aff6b3 rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_75a5faaf_0349_4e6f_9c2f_536bccaf398c ;
+                                           skos:altLabel "BulkStructure"@en ;
+                                           skos:prefLabel "BulkModel"@en ;
+                                           <https://w3id.org/emmo#elucidation> "An atomistic system model of the bulk of a material, periodic in all three directions."@en .
+
+###  https://w3id.org/emmo/domain/atomistic#EMMO_7e7b610d_80ba_4a4e_8a75_6a7625bd3cd2
+:EMMO_7e7b610d_80ba_4a4e_8a75_6a7625bd3cd2 rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_75a5faaf_0349_4e6f_9c2f_536bccaf398c ;
+                                           skos:altLabel "SurfaceStructure"@en ,
+                                                         "SlabStructure"@en ,
+                                                         "SlabModel"@en ;
+                                           skos:prefLabel "SurfaceModel"@en ;
+                                           <https://w3id.org/emmo#elucidation> "An atomistic system model of a surface, usually as a slab that is periodic in two directions and separated by vacuum in the third."@en .
+
+###  https://w3id.org/emmo/domain/atomistic#EMMO_7b7e7b8c_d0b0_4787_b382_a58ad999f4d4
+:EMMO_7b7e7b8c_d0b0_4787_b382_a58ad999f4d4 rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_75a5faaf_0349_4e6f_9c2f_536bccaf398c ;
+                                           skos:prefLabel "GasPhaseModel"@en ;
+                                           <https://w3id.org/emmo#elucidation> "An atomistic system model of one or more isolated gas-phase species, such as an atom or a molecule in a large box or in a non-periodic structure."@en .
+
+
 #################################################################
 #    Individuals
 #################################################################
