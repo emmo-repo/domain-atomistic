@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
-    <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
-	    <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4" uri="atomistic.ttl"/>
-	    <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4/dependencies" uri="atomistic-dependencies.ttl"/>
-    </group>
+  <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
+    <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4"               uri="atomistic.ttl"/>
+    <!-- The URL redirects to squashed dependencies on GitHub Pages - don't change it -->
+    <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4/dependencies"  uri="https://w3id.org/emmo/domain/atomistic/0.0.4/dependencies"/>
+  </group>
 </catalog>
