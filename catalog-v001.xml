@@ -2,7 +2,7 @@
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
   <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
     <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4"               uri="atomistic.ttl"/>
-    <!-- The URL redirects to squashed dependencies on GitHub Pages - don't change it -->
+    <!-- The URL redirects to squashed dependencies on GitHub Pages - only change locally if development is performed using updated dependencies -->
     <uri name="https://w3id.org/emmo/domain/atomistic/0.0.4/dependencies"  uri="https://w3id.org/emmo/domain/atomistic/0.0.4/dependencies"/>
   </group>
 </catalog>
