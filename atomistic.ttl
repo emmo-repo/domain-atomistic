@@ -21,7 +21,7 @@
                                           dcterms:title "Atomistic Domain Ontology"@en ;
                                           dcterms:hasFormat <https://www.w3.org/TR/turtle/> ;
                                           dcterms:issued "2019-11-27" ;
-                                          dcterms:license <https://creativecommons.org/licenses/by/4.0/legalcode> ;
+                                          dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
                                           dcterms:modified "2026-12-16" ;
                                           bibo:status <http://purl.org/ontology/bibo/status/published> ;
                                           vann:preferredNamespacePrefix "atom" ;
