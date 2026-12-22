@@ -180,7 +180,8 @@ skos:scopeNote rdf:type owl:AnnotationProperty ;
 
 ###  https://w3id.org/emmo/domain/atomistic#EMMO_2be6633a-e701-41a7-a42b-0e89f262d82c
 :EMMO_2be6633a-e701-41a7-a42b-0e89f262d82c rdf:type owl:Class ;
-                                           rdfs:subClassOf :EMMO_78e3ce89-632d-4a3e-a194-a051df2f5d5f ;
+                                           rdfs:subClassOf :EMMO_78e3ce89-632d-4a3e-a194-a051df2f5d5f ,
+                                                           :EMMO_f228ac90-1355-4617-85f6-044e1182c767 ;
                                            skos:prefLabel "NWChemGeometryOptimization"@en ;
                                            <https://w3id.org/emmo#EMMO_0fa6566e_500f_4d24_baa9_b2b22c9a0b72> "This is not necessarily an optimisation to the ground state, as can also be a saddle point."@en ;
                                            <https://w3id.org/emmo#elucidation> "Geometry optimisation performed with NWChem"@en .
@@ -397,8 +398,11 @@ the potential energies for all the particles in the system."""@en .
 ###  https://w3id.org/emmo/domain/atomistic#83a69cf2-00c1-58b8-915b-76cb3549890a
 <https://w3id.org/emmo/domain/atomistic#83a69cf2-00c1-58b8-915b-76cb3549890a> rdf:type owl:Class ;
                                                                               rdfs:subClassOf <https://w3id.org/emmo#EMMO_6eca09be_17e9_445e_abc9_000aa61b7a11> ;
+                                                                              skos:altLabel "DFT"@en ;
+                                                                              <http://purl.org/ontology/bibo/doi> "10.1103/PhysRev.136.B864" ,
+                                                                                                                  "10.1103/PhysRev.140.A1133" ;
                                                                               skos:prefLabel "DensityFunctionalTheory"@en ;
-                                                                              <https://w3id.org/emmo#elucidation> """An efficient computional method for solving the many-electron
+                                                                              <https://w3id.org/emmo#elucidation> """An efficient computational method for solving the many-electron
 (time-independent) Schrödinger equation."""@en .
 
 
@@ -432,6 +436,15 @@ the potential energies for all the particles in the system."""@en .
                                            <https://w3id.org/emmo#elucidation> "An atomistic system model of one or more isolated gas-phase species, such as an atom or a molecule in a large box or in a non-periodic structure."@en .
 
 
+###  https://w3id.org/emmo/domain/atomistic#EMMO_f228ac90-1355-4617-85f6-044e1182c767
+:EMMO_f228ac90-1355-4617-85f6-044e1182c767 rdf:type owl:Class ;
+                                           rdfs:subClassOf <https://w3id.org/emmo#EMMO_5dd63d84_57f5_4b79_b760_fe940c06680d> ;
+                                           skos:altLabel "GeometryOptimisation"@en , "StructureOptimisation"@en , "StructureRelaxation"@en ;
+                                           <https://w3id.org/emmo#EMMO_0fa6566e_500f_4d24_baa9_b2b22c9a0b72> "This is not necessarily an optimisation to the ground state, as it can also be a saddle point."@en ;
+                                           skos:prefLabel "GeometryOptimization"@en ;
+                                           <https://w3id.org/emmo#elucidation> "A computation that changes the positions of the atoms, and possibly the shape and size of the simulation cell, to find a stationary point of the potential energy surface, usually a local minimum."@en .
+
+
 #################################################################
 #    Individuals
 #################################################################
@@ -443,9 +456,22 @@ the potential energies for all the particles in the system."""@en .
              <https://w3id.org/emmo#elucidation> "The Dunning correlation-consistent polarized basis set with double-zeta for the valence orbitals."@en .
 
 
+###  https://w3id.org/emmo/domain/atomistic#beef-vdw
+:beef-vdw rdf:type owl:NamedIndividual ,
+                   :EMMO_1338c034-b1cb-478e-a60b-816b96280ac6 ;
+          skos:altLabel "BEEF-vdW"@en ;
+          <http://purl.org/ontology/bibo/doi> "10.1103/PhysRevB.85.235149" ;
+          skos:example "VASP: GGA = BF, LUSE_VDW = .TRUE., ZAB_VDW = -1.8867"@en ;
+          skos:prefLabel "beef-vdw"@en ;
+          <https://w3id.org/emmo#elucidation> "The Bayesian error estimation functional with van der Waals correlation, a GGA exchange-correlation functional with non-local correlation, made for surface science."@en .
+
+
 ###  https://w3id.org/emmo/domain/atomistic#b3lyp
 :b3lyp rdf:type owl:NamedIndividual ,
                 :EMMO_1338c034-b1cb-478e-a60b-816b96280ac6 ;
+       skos:altLabel "B3LYP"@en ;
+       <http://purl.org/ontology/bibo/doi> "10.1021/j100096a001" ;
+       skos:example "NWChem: xc b3lyp"@en ;
        skos:prefLabel "b3lyp"@en ;
        <https://w3id.org/emmo#elucidation> "The Becke, 3-parameter, Lee-Yang-Parr hybrid exchange-correlation functional."@en .
 
@@ -460,8 +486,32 @@ the potential energies for all the particles in the system."""@en .
 ###  https://w3id.org/emmo/domain/atomistic#pbe
 :pbe rdf:type owl:NamedIndividual ,
               :EMMO_1338c034-b1cb-478e-a60b-816b96280ac6 ;
+     skos:altLabel "PBE"@en ;
+     <http://purl.org/ontology/bibo/doi> "10.1103/PhysRevLett.77.3865" ;
+     skos:example "NWChem: xc xpbe96 cpbe96"@en ,
+                  "VASP: GGA = PE"@en ;
      skos:prefLabel "pbe"@en ;
-     <https://w3id.org/emmo#elucidation> "The Predew-Burke-Ernzerhof exchange-correlation functional"@en .
+     <https://w3id.org/emmo#elucidation> "The Perdew-Burke-Ernzerhof generalised gradient approximation (GGA) exchange-correlation functional."@en .
+
+
+###  https://w3id.org/emmo/domain/atomistic#r2scan
+:r2scan rdf:type owl:NamedIndividual ,
+                 :EMMO_1338c034-b1cb-478e-a60b-816b96280ac6 ;
+        skos:altLabel "r2SCAN"@en ;
+        <http://purl.org/ontology/bibo/doi> "10.1021/acs.jpclett.0c02405" ;
+        skos:example "VASP: METAGGA = R2SCAN"@en ;
+        skos:prefLabel "r2scan"@en ;
+        <https://w3id.org/emmo#elucidation> "The regularised-restored strongly constrained and appropriately normed (r2SCAN) meta-GGA exchange-correlation functional."@en .
+
+
+###  https://w3id.org/emmo/domain/atomistic#rpbe
+:rpbe rdf:type owl:NamedIndividual ,
+               :EMMO_1338c034-b1cb-478e-a60b-816b96280ac6 ;
+      skos:altLabel "RPBE"@en ;
+      <http://purl.org/ontology/bibo/doi> "10.1103/PhysRevB.59.7413" ;
+      skos:example "VASP: GGA = RP"@en ;
+      skos:prefLabel "rpbe"@en ;
+      <https://w3id.org/emmo#elucidation> "The revised Perdew-Burke-Ernzerhof GGA exchange-correlation functional of Hammer, Hansen and Norskov, made for adsorption energies."@en .
 
 
 ###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
