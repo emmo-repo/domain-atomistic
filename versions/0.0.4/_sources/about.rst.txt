@@ -1,0 +1,43 @@
+=========================
+Atomistic Domain Ontology
+=========================
+
+:Ontology IRI: `https://w3id.org/emmo/domain/atomistic <https://w3id.org/emmo/domain/atomistic>`__
+:Namespace: https://w3id.org/emmo/domain/atomistic#
+:Version IRI: `https://w3id.org/emmo/domain/0.0.4/atomistic <https://w3id.org/emmo/domain/0.0.4/atomistic>`__
+:Version Info: 0.0.4
+:Prior Version: 0.0.3
+:Preferred Namespace Prefix: atom
+
+Abstract
+--------
+
+An EMMO-based domain ontology for atomistic and electronic modelling. Atomistic is released under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+Comment
+-------
+
+Contacts:
+Jesper Friis
+SINTEF
+email: jesper.friis@sintef.no
+
+Francesca L. Bleken
+SINTEF
+email: francesca.l.bleken@sintef.no
+
+Details
+-------
+
+:Creator:
+
+   - `FrancescaBleken <https://orcid.org/0000-0001-8869-3718>`__
+   - `JesperFriis <https://orcid.org/0000-0002-1560-809X>`__
+
+:Publisher: `https://emmc.eu <https://emmc.eu>`__
+:License: `https://creativecommons.org/licenses/by/4.0 <https://creativecommons.org/licenses/by/4.0>`__
+:Issued: 2019-11-27
+:Modified: 2026-12-16
+:Has Format: `https://www.w3.org/TR/turtle <https://www.w3.org/TR/turtle>`__
+:Homepage: `https://github.com/emmo-repo/domain-atomistic <https://github.com/emmo-repo/domain-atomistic>`__
+:Status: `http://purl.org/ontology/bibo/status/published <http://purl.org/ontology/bibo/status/published>`__
