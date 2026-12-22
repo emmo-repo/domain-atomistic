@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1318" height="862" viewBox="0 0 1318 862" font-family="Helvetica, Arial, sans-serif">
+<title>Overview of the Atomistic Domain Ontology v0.0.4</title>
+<rect width="1318" height="862" fill="#f7f8fa"/>
+<text x="22.0" y="42.0" font-size="26" fill="#1f2933" font-weight="700" font-style="normal" text-anchor="start">Atomistic Domain Ontology</text>
+<text x="22.0" y="68.0" font-size="14" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">An EMMO-based domain ontology for atomistic and electronic modelling</text>
+<rect x="1106.9" y="26" width="189.1" height="28" rx="14" fill="#1f2933"/>
+<text x="1201.5" y="45.0" font-size="13" fill="#ffffff" font-weight="600" font-style="normal" text-anchor="middle">v0.0.4  ·  EMMO 1.0.4</text>
+<rect x="22" y="92" width="410" height="390" rx="10" fill="#ffffff" stroke="#a1bedb" stroke-width="1.2"/>
+<rect x="22" y="92" width="6" height="390" rx="3" fill="#2f6fb0"/>
+<text x="42.0" y="119.0" font-size="15.5" fill="#2f6fb0" font-weight="700" font-style="normal" text-anchor="start">Atomistic computation models</text>
+<rect x="42" y="136" width="167.1" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="50.0" y="148.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:MathematicalModel</text>
+<path d="M54,154 V170 H64" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="64.0" y="160.0" width="218.7" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="73.0" y="174.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">AtomisticComputationModel</text>
+<path d="M74.0,180.0 V196.0 H86.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="86.0" y="186.0" width="180.0" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="95.0" y="200.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">AtomisticSystemModel</text>
+<path d="M96.0,206.0 V222.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="108.0" y="212.0" width="90.5" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="117.0" y="226.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">BulkModel</text>
+<path d="M96.0,206.0 V248.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="108.0" y="238.0" width="113.8" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="117.0" y="252.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">SurfaceModel</text>
+<path d="M96.0,206.0 V274.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="108.0" y="264.0" width="122.9" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="117.0" y="278.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">GasPhaseModel</text>
+<path d="M74.0,180.0 V300.0 H86.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="86.0" y="290.0" width="96.9" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="95.0" y="304.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">Functional</text>
+<path d="M96.0,310.0 V325.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="108.0" y="316.0" width="38.4" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="115.0" y="328.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">PBE</text>
+<rect x="151.4" y="316.0" width="46.6" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="158.4" y="328.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">RPBE</text>
+<rect x="203.0" y="316.0" width="53.5" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="210.0" y="328.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">B3LYP</text>
+<rect x="261.5" y="316.0" width="60.4" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="268.5" y="328.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">r2SCAN</text>
+<rect x="326.8" y="316.0" width="75.4" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="333.8" y="328.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">BEEF-vdW</text>
+<path d="M74.0,180.0 V350.0 H86.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="86.0" y="340.0" width="82.8" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="95.0" y="354.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">BasisSet</text>
+<path d="M96.0,360.0 V375.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="108.0" y="366.0" width="93.6" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="115.0" y="378.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">aug-cc-pVDZ</text>
+<path d="M74.0,180.0 V400.0 H86.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="86.0" y="390.0" width="129.3" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="95.0" y="404.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">SolvationModel</text>
+<path d="M96.0,410.0 V425.0 H108.0" fill="none" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="108.0" y="416.0" width="54.7" height="18" rx="9" fill="#ffffff" stroke="#2f6fb0" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="115.0" y="428.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">COSMO</text>
+<path d="M74.0,180.0 V450.0 H86.0" fill="none" stroke="#2f6fb0" stroke-width="1.2"/>
+<rect x="86.0" y="440.0" width="184.9" height="20" rx="4" fill="#e1eaf3" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="95.0" y="454.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">SolvationModelSolvent</text>
+<rect x="454" y="92" width="410" height="390" rx="10" fill="#ffffff" stroke="#c3afd6" stroke-width="1.2"/>
+<rect x="454" y="92" width="6" height="390" rx="3" fill="#7b4fa6"/>
+<text x="474.0" y="119.0" font-size="15.5" fill="#7b4fa6" font-weight="700" font-style="normal" text-anchor="start">Quantum-mechanical theory</text>
+<rect x="474" y="136" width="152.8" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="482.0" y="148.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:ElectronicModel</text>
+<path d="M486,154 V170 H496" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="496.0" y="160.0" width="200.4" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="505.0" y="174.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">DensityFunctionalTheory</text>
+<text x="704.4" y="174.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">DFT</text>
+<rect x="474" y="192" width="152.8" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="482.0" y="204.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:PhysicsEquation</text>
+<path d="M486,210 V226 H496" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="496.0" y="216.0" width="168.0" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="505.0" y="230.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">SchrodingerEquation</text>
+<text x="672.0" y="230.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">has Hamiltonian, WaveFunction</text>
+<path d="M506.0,236.0 V252.0 H518.0" fill="none" stroke="#7b4fa6" stroke-width="1.2"/>
+<rect x="518.0" y="242.0" width="273.0" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="527.0" y="256.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">TimeDependentSchrodingerEquation</text>
+<path d="M506.0,236.0 V278.0 H518.0" fill="none" stroke="#7b4fa6" stroke-width="1.2"/>
+<rect x="518.0" y="268.0" width="288.5" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="527.0" y="282.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">TimeIndependentSchrodingerEquation</text>
+<path d="M528.0,288.0 V304.0 H540.0" fill="none" stroke="#7b4fa6" stroke-width="1.2"/>
+<rect x="540.0" y="294.0" width="147.6" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="549.0" y="308.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">KohnShamEquation</text>
+<rect x="474" y="326" width="186.9" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="482.0" y="338.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:MathematicalOperator</text>
+<path d="M486,344 V360 H496" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="496.0" y="350.0" width="144.8" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="505.0" y="364.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">PhysicalOperator</text>
+<path d="M506.0,370.0 V386.0 H518.0" fill="none" stroke="#7b4fa6" stroke-width="1.2"/>
+<rect x="518.0" y="376.0" width="106.0" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="527.0" y="390.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">Hamiltonian</text>
+<text x="632.0" y="390.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">hasEigenvalue some Energy</text>
+<rect x="474" y="408" width="216.9" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="482.0" y="420.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:ISQDimensionlessQuantity</text>
+<path d="M486,426 V442 H496" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="496.0" y="432.0" width="113.8" height="20" rx="4" fill="#ece6f2" stroke="#7b4fa6" stroke-width="1.2"/>
+<text x="505.0" y="446.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">WaveFunction</text>
+<rect x="886" y="92" width="410" height="390" rx="10" fill="#ffffff" stroke="#e2b298" stroke-width="1.2"/>
+<rect x="886" y="92" width="6" height="390" rx="3" fill="#c0561b"/>
+<text x="906.0" y="119.0" font-size="15.5" fill="#c0561b" font-weight="700" font-style="normal" text-anchor="start">Computations</text>
+<rect x="906" y="136" width="255.3" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="914.0" y="148.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:PhysicsMathematicalComputation</text>
+<path d="M918,154 V170 H928" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="928.0" y="160.0" width="184.9" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="937.0" y="174.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">ElectronicComputation</text>
+<path d="M938.0,180.0 V196.0 H950.0" fill="none" stroke="#c0561b" stroke-width="1.2"/>
+<rect x="950.0" y="186.0" width="133.5" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="959.0" y="200.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">DFTComputation</text>
+<path d="M938.0,180.0 V222.0 H950.0" fill="none" stroke="#c0561b" stroke-width="1.2"/>
+<rect x="950.0" y="212.0" width="158.1" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="959.0" y="226.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">NWChemComputation</text>
+<path d="M960.0,232.0 V248.0 H972.0" fill="none" stroke="#c0561b" stroke-width="1.2"/>
+<rect x="972.0" y="238.0" width="191.1" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="981.0" y="252.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">NWChemDFTModuleCOSMO</text>
+<path d="M960.0,232.0 V274.0 H972.0" fill="none" stroke="#c0561b" stroke-width="1.2"/>
+<rect x="972.0" y="264.0" width="252.5" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="981.0" y="278.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">NWChemFiniteDifferenceHessian</text>
+<path d="M960.0,232.0 V300.0 H972.0" fill="none" stroke="#c0561b" stroke-width="1.2"/>
+<rect x="972.0" y="290.0" width="230.7" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="981.0" y="304.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">NWChemGeometryOptimization</text>
+<path d="M918,154 V326 H928" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="928.0" y="316.0" width="178.6" height="20" rx="4" fill="#f6e7df" stroke="#c0561b" stroke-width="1.2"/>
+<text x="937.0" y="330.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">GeometryOptimization</text>
+<rect x="22" y="504" width="410" height="296" rx="10" fill="#ffffff" stroke="#9acabe" stroke-width="1.2"/>
+<rect x="22" y="504" width="6" height="296" rx="3" fill="#1f8a70"/>
+<text x="42.0" y="531.0" font-size="15.5" fill="#1f8a70" font-weight="700" font-style="normal" text-anchor="start">Potential energy surface</text>
+<rect x="42" y="548" width="127.5" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="50.0" y="560.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:TwoManifold</text>
+<path d="M54,566 V582 H64" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="64.0" y="572.0" width="192.7" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="73.0" y="586.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">PotentialEnergySurface</text>
+<text x="264.7" y="586.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">PES</text>
+<rect x="42" y="604" width="85.6" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="50.0" y="616.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:Point</text>
+<path d="M54,622 V638 H64" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="64.0" y="628.0" width="137.0" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="73.0" y="642.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">StationaryPoint</text>
+<path d="M74.0,648.0 V664.0 H86.0" fill="none" stroke="#1f8a70" stroke-width="1.2"/>
+<rect x="86.0" y="654.0" width="76.4" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="95.0" y="668.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">Minimum</text>
+<path d="M74.0,648.0 V690.0 H86.0" fill="none" stroke="#1f8a70" stroke-width="1.2"/>
+<rect x="86.0" y="680.0" width="106.0" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="95.0" y="694.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">SaddlePoint</text>
+<path d="M74.0,648.0 V716.0 H86.0" fill="none" stroke="#1f8a70" stroke-width="1.2"/>
+<rect x="86.0" y="706.0" width="164.5" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="95.0" y="720.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">PESStationaryPoint</text>
+<text x="258.5" y="720.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">isPartOf some PES</text>
+<path d="M96.0,726.0 V742.0 H108.0" fill="none" stroke="#1f8a70" stroke-width="1.2"/>
+<rect x="108.0" y="732.0" width="103.9" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="117.0" y="746.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">PESMinimum</text>
+<path d="M96.0,726.0 V768.0 H108.0" fill="none" stroke="#1f8a70" stroke-width="1.2"/>
+<rect x="108.0" y="758.0" width="133.5" height="20" rx="4" fill="#dfeeea" stroke="#1f8a70" stroke-width="1.2"/>
+<text x="117.0" y="772.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">PESSaddlePoint</text>
+<rect x="454" y="504" width="410" height="296" rx="10" fill="#ffffff" stroke="#d4a3bc" stroke-width="1.2"/>
+<rect x="454" y="504" width="6" height="296" rx="3" fill="#a0346b"/>
+<text x="474.0" y="531.0" font-size="15.5" fill="#a0346b" font-weight="700" font-style="normal" text-anchor="start">Simulation software</text>
+<rect x="474" y="548" width="263.1" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="482.0" y="560.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:PhysicalBasedSimulationSoftware</text>
+<path d="M486,566 V582 H496" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="496.0" y="572.0" width="235.6" height="20" rx="4" fill="#f1e2ea" stroke="#a0346b" stroke-width="1.2"/>
+<text x="505.0" y="586.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">AtomisticSimulationSoftware</text>
+<path d="M506.0,592.0 V608.0 H518.0" fill="none" stroke="#a0346b" stroke-width="1.2"/>
+<rect x="518.0" y="598.0" width="190.5" height="20" rx="4" fill="#f1e2ea" stroke="#a0346b" stroke-width="1.2"/>
+<text x="527.0" y="612.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">DFTSimulationSoftware</text>
+<text x="716.5" y="612.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">e.g. VASP, NWChem</text>
+<path d="M506.0,592.0 V634.0 H518.0" fill="none" stroke="#a0346b" stroke-width="1.2"/>
+<rect x="518.0" y="624.0" width="243.4" height="20" rx="4" fill="#f1e2ea" stroke="#a0346b" stroke-width="1.2"/>
+<text x="527.0" y="638.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">ForceFieldSimulationSoftware</text>
+<text x="769.4" y="638.0" font-size="11" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">e.g. LAMMPS</text>
+<rect x="886" y="504" width="410" height="296" rx="10" fill="#ffffff" stroke="#b5bca1" stroke-width="1.2"/>
+<rect x="886" y="504" width="6" height="296" rx="3" fill="#5b6b2f"/>
+<text x="906.0" y="531.0" font-size="15.5" fill="#5b6b2f" font-weight="700" font-style="normal" text-anchor="start">Electronic states and properties</text>
+<rect x="906" y="548" width="134.1" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="914.0" y="560.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:TemporalTile</text>
+<path d="M918,566 V582 H928" fill="none" stroke="#b8c0c8" stroke-width="1.2" stroke-dasharray="4 2"/>
+<rect x="928.0" y="572.0" width="137.0" height="20" rx="4" fill="#e8eae1" stroke="#5b6b2f" stroke-width="1.2"/>
+<text x="937.0" y="586.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">ElectronicState</text>
+<path d="M938.0,592.0 V608.0 H950.0" fill="none" stroke="#5b6b2f" stroke-width="1.2"/>
+<rect x="950.0" y="598.0" width="106.0" height="20" rx="4" fill="#e8eae1" stroke="#5b6b2f" stroke-width="1.2"/>
+<text x="959.0" y="612.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">GroundState</text>
+<text x="906.0" y="644.0" font-size="12.5" fill="#5b6b2f" font-weight="700" font-style="normal" text-anchor="start">Relations</text>
+<rect x="906" y="654" width="92.9" height="19" rx="3" fill="#ffffff" stroke="#5b6b2f"/>
+<text x="913.0" y="667.6" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">hasSpecies</text>
+<text x="1006.9" y="667.6" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">Material → MolecularEntity</text>
+<rect x="906" y="679" width="116.1" height="19" rx="3" fill="#ffffff" stroke="#5b6b2f"/>
+<text x="913.0" y="692.6" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">hasEigenvalue</text>
+<text x="1030.1" y="692.6" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">MathematicalOperator → e.g. Energy</text>
+<rect x="906" y="704" width="145.0" height="19" rx="3" fill="#ffffff" stroke="#5b6b2f"/>
+<text x="913.0" y="717.6" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">hasNumberOfAtoms</text>
+<text x="1059.0" y="717.6" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">MolecularEntity → xsd:int</text>
+<defs><marker id="arr1f8a70" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f8a70"/></marker><marker id="arr5b6b2f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b2f"/></marker><marker id="arr2f6fb0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fb0"/></marker><marker id="arrc0561b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0561b"/></marker><marker id="arr7b4fa6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b4fa6"/></marker><marker id="arra0346b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a0346b"/></marker></defs>
+<path d="M1202.7,300.0 H1210.7 Q1216.7,300.0 1216.7,306.0 V320.0 Q1216.7,326.0 1210.7,326.0 H1108.6" fill="none" stroke="#c0561b" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arrc0561b)"/>
+<path d="M211.9,742.0 H394.6 Q400.6,742.0 400.6,736.0 V670.0 Q400.6,664.0 394.6,664.0 H164.4" fill="none" stroke="#1f8a70" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arr1f8a70)"/>
+<path d="M241.5,768.0 H410.6 Q416.6,768.0 416.6,762.0 V696.0 Q416.6,690.0 410.6,690.0 H194.0" fill="none" stroke="#1f8a70" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arr1f8a70)"/>
+<rect x="22" y="828" width="118" height="18" rx="9" fill="#eef1f4" stroke="#b8c0c8" stroke-dasharray="4 2"/>
+<text x="30.0" y="840.8" font-size="11.5" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">emmo:Parent</text>
+<text x="150.0" y="841.0" font-size="12" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">class in EMMO</text>
+<rect x="272" y="828" width="74" height="20" rx="4" fill="#e8eef6" stroke="#2f6fb0" stroke-width="1.2"/>
+<text x="281.0" y="842.2" font-size="12.5" fill="#1f2933" font-weight="600" font-style="normal" text-anchor="start">Class</text>
+<text x="356.0" y="842.0" font-size="12" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">class in this ontology (lines = subclass of)</text>
+<rect x="652" y="829" width="56" height="18" rx="9" fill="#fff" stroke="#2f6fb0" stroke-dasharray="3 2"/>
+<text x="659.0" y="841.8" font-size="11" fill="#2f6fb0" font-weight="normal" font-style="normal" text-anchor="start">PBE</text>
+<text x="718.0" y="842.0" font-size="12" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">named individual</text>
+<path d="M842,838 H882" stroke="#6b7682" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arr2f6fb0)"/>
+<text x="892.0" y="842.0" font-size="12" fill="#6b7682" font-weight="normal" font-style="normal" text-anchor="start">additional superclass</text>
+<text x="1052.0" y="842.0" font-size="12" fill="#6b7682" font-weight="normal" font-style="italic" text-anchor="start">italic = note / restriction</text>
+</svg>
