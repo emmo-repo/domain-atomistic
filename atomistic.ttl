@@ -398,8 +398,11 @@ the potential energies for all the particles in the system."""@en .
 ###  https://w3id.org/emmo/domain/atomistic#83a69cf2-00c1-58b8-915b-76cb3549890a
 <https://w3id.org/emmo/domain/atomistic#83a69cf2-00c1-58b8-915b-76cb3549890a> rdf:type owl:Class ;
                                                                               rdfs:subClassOf <https://w3id.org/emmo#EMMO_6eca09be_17e9_445e_abc9_000aa61b7a11> ;
+                                                                              skos:altLabel "DFT"@en ;
+                                                                              <http://purl.org/ontology/bibo/doi> "10.1103/PhysRev.136.B864" ,
+                                                                                                                  "10.1103/PhysRev.140.A1133" ;
                                                                               skos:prefLabel "DensityFunctionalTheory"@en ;
-                                                                              <https://w3id.org/emmo#elucidation> """An efficient computional method for solving the many-electron
+                                                                              <https://w3id.org/emmo#elucidation> """An efficient computational method for solving the many-electron
 (time-independent) Schrödinger equation."""@en .
 
 
